@@ -88,6 +88,7 @@ See design tools plugins [here](https://github.com/goabstract/Awesome-Design-Too
 - [Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/) - First stable version of the Design Tokens Community Group specification, with format, color and resolver modules.
 - [Diez](https://diez.org/) - Free & open-source developer toolkit for expressing visual styles that can be shared across codebases, native platforms, and teams (no longer maintained).
 - [Design Tokens Validator](https://animaapp.github.io/design-token-validator-site/) - Validate your design tokens against the Design Token Community Group spec.
+- [Everyone's Design](https://everyonesdesign.pages.dev/) - Reference of design tokens for 76 brands, with color, typography, component and radius values exported as DTCG 2025.10 JSON, CSS custom properties, Figma variables and Tailwind presets.
 
 ### Plugins
 
