@@ -175,6 +175,7 @@ Tools and formats that make a design system readable by coding agents.
 - [Figma Console MCP](https://github.com/southleft/figma-console-mcp) - MCP server that connects AI assistants to Figma for design system extraction, creation and debugging.
 - [Figma MCP server](https://developers.figma.com/docs/figma-mcp-server/) - Official server that gives AI agents the design context of your Figma files to generate code, and lets them write back to the canvas.
 - [Storybook MCP addon](https://storybook.js.org/addons/@storybook/addon-mcp) - Helps agents write and test stories for your UI components.
+- [Mova UI](https://mova-ui.com/) - Open-source (MIT) React motion component library with offline source-copy CLI and an Agent Skill (`SKILL.md`) for coding agents.
 
 ## Testing
 
