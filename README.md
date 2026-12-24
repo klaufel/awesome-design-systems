@@ -102,6 +102,7 @@ See design tools plugins [here](https://github.com/goabstract/Awesome-Design-Too
 - [Superposition](https://superposition.design/) - Extract design tokens from websites and use them in code and in your design tool. Use the design system you already have.
 - [Terrazzo](https://terrazzo.app/) - Generate code for web, mobile and native apps from design tokens JSON in the Design Tokens Community Group format.
 - [Theo](https://github.com/salesforce-ux/theo) - An abstraction for transforming and formatting Design Tokens (archived, superseded by Style Dictionary).
+- [Tokenbook](https://github.com/prosazhin/tokenbook) - Edit DTCG design tokens, compare themes, and publish a searchable catalog from the same JSON files.
 
 ### Articles
 
