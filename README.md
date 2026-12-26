@@ -171,6 +171,7 @@ More info to Storybook [here](https://github.com/lauthieb/awesome-storybook)!
 Tools and formats that make a design system readable by coding agents.
 
 - [DESIGN.md](https://github.com/google-labs-code/design.md) - Format specification for describing a visual identity and design system to coding agents.
+- [DESIGN.md & WCAG 2.2 Generator](https://sheydin.com/tools/design-md) - Browser tool to audit semantic tokens and UI states against WCAG 2.2 using OKLCH and export DESIGN.md, Tailwind v4 @theme, and W3C tokens.json.
 - [Figma Code Connect](https://github.com/figma/code-connect) - Connects design system components in code with their counterparts in Figma, so developers and agents get real snippets.
 - [Figma Console MCP](https://github.com/southleft/figma-console-mcp) - MCP server that connects AI assistants to Figma for design system extraction, creation and debugging.
 - [Figma MCP server](https://developers.figma.com/docs/figma-mcp-server/) - Official server that gives AI agents the design context of your Figma files to generate code, and lets them write back to the canvas.
