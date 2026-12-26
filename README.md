@@ -107,6 +107,7 @@ See design tools plugins [here](https://github.com/goabstract/Awesome-Design-Too
 
 - [A designer's guide to the Figma API](https://medium.com/@danhollick/a-designers-guide-to-the-figma-api-64f2785969d8)
 - [Building a Visual Studio Code Theme with Style Dictionary](https://dbanks.design/blog/vs-code-theme-with-style-dictionary/)
+- [Design token naming convention](https://buninux.com/design-tokens) - Global, Theme and Component token model for AI agents, with a benchmark against six other token systems.
 - [Design tokens with Figma](https://blog.prototypr.io/design-tokens-with-figma-aef25c42430f)
 - [Documenting Design Tokens](https://dbanks.design/blog/documenting-design-tokens/)
 - [How to manage your Design Tokens with Style Dictionary](https://medium.com/@didoo/how-to-manage-your-design-tokens-with-style-dictionary-98c795b938aa)
