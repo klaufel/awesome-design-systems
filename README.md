@@ -77,6 +77,7 @@ See design tools plugins [here](https://github.com/goabstract/Awesome-Design-Too
 - [Stark](https://www.getstark.co/) - Empowers you to design with accessibility in mind from conception of brand to fruition of product. Contrast checker, colorblind simulation and color suggestions.
 - [The A11Y Project](https://www.a11yproject.com/) - A community-driven effort to make web accessibility easier. See [resources](https://www.a11yproject.com/resources/) section.
 - [InclusiveColors palette creator](https://www.inclusivecolors.com/) - Creates accessible custom Tailwind-style color palettes that pass WCAG contrast checks and can be exported to CSS/Figma/Adobe.
+- [StyleLens](https://stylelens.windseed.app) - Browser extension to inspect live CSS, fonts, colors, and WCAG AA/AAA contrast on hover, and export design tokens (:root CSS vars, Tailwind v4 @theme, Tailwind v3 config, W3C JSON) plus contrast audit reports ([GitHub](https://github.com/WooodHead/stylelens)).
 
 ### Design tools articles
 
