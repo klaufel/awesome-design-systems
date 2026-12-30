@@ -52,6 +52,7 @@ See more design systems [here](https://github.com/alexpate/awesome-design-system
 - [Design Systems Survey](https://designsystemssurvey.seesparkbox.com/) - Designers and developers from more than 20 industries tell us about their design systems and their uses.
 - [Design.system](https://www.design.systems/) - Resources for the design systems community.
 - [Super friendly](https://superfriendlydesign.systems/) - We help in-house teams make better digital products with design systems.
+- [Pegasus Design System](https://www.pegasusdesignsystem.com) - Commercial Figma library and matching React components built on shadcn/ui, with shared tokens and a public Storybook.
 
 ## UI Design tools
 
