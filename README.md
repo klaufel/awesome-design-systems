@@ -97,6 +97,7 @@ See design tools plugins [here](https://github.com/goabstract/Awesome-Design-Too
 
 ### Tools
 
+- [ExtractVibe](https://extractvibe.com/brands) - Extract color palettes, typography scales, W3C Design Tokens, CSS variables, and DESIGN.md specs from live websites.
 - [Figmagic](https://github.com/mikaelvesavuori/figmagic) - Generate design tokens, export graphics, and extract design token-driven React components from your Figma documents.
 - [Style Dictionary](https://github.com/style-dictionary/style-dictionary) - A Style Dictionary uses design tokens to define styles once and use those styles on any platform or language.
 - [Superposition](https://superposition.design/) - Extract design tokens from websites and use them in code and in your design tool. Use the design system you already have.
